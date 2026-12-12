@@ -1,1 +1,1 @@
-let {MAKEFUN_INPUT_DIR:d,MAKEFUN_OUTPUT_DIR:o}=process.env,f=require('fs'),[n]=f.readdirSync(d),s=f.readFileSync(d+'/'+n,'utf8');f.writeFileSync(o+'/'+n.slice(0,-3)+'.out',s.replace(/^.*\n/,'').replace(/(.)\1*/g,m=>m.length+m[0]))
+let {MAKEFUN_INPUT_DIR:d,MAKEFUN_OUTPUT_DIR:o}=process.env,f=require('fs'),[n]=f.readdirSync(d),s=f.readFileSync(d+'/'+n,'utf8');f.writeFileSync(o+'/'+n.slice(0,-3)+'.out',s.replace(/^.*\n/,'').replace(/(.)\1*/g,r=>r.length+r[0]))
